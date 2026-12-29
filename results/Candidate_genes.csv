@@ -1,0 +1,39 @@
+gene_symbol,ensembl_id,variants,confidence_tier,reasons
+ABCA1,ENSG00000165029,rs2740488,direct overlap,GWAS Catalog mapped; VEP transcript overlap
+ABCA7,ENSG00000064687,rs12151021,direct overlap,GWAS Catalog mapped; VEP nearby; VEP transcript overlap
+ALDH1A2,ENSG00000128918,rs261291,direct overlap,GWAS Catalog mapped; VEP transcript overlap
+APOE,ENSG00000130203,rs429358,direct overlap,GWAS Catalog mapped; VEP nearby; VEP transcript overlap
+CD2AP,ENSG00000198087,rs4715025,direct overlap,GWAS Catalog mapped; VEP nearby; VEP transcript overlap
+CLU,ENSG00000120885,rs4236673,direct overlap,GWAS Catalog mapped; VEP nearby; VEP transcript overlap
+CR1,ENSG00000203710,rs12037841,direct overlap,GWAS Catalog mapped; VEP nearby; VEP transcript overlap
+GRN,ENSG00000030582,rs5848,direct overlap,GWAS Catalog mapped; VEP nearby; VEP transcript overlap
+IL6R,ENSG00000160712,rs61812598,direct overlap,GWAS Catalog mapped; VEP transcript overlap
+MS4A4A,ENSG00000110079,rs1582763,direct overlap,GWAS Catalog mapped; VEP transcript overlap
+PILRA,ENSG00000085514,rs1859788,direct overlap,GWAS Catalog mapped; VEP transcript overlap
+SLC24A4,ENSG00000140090,rs12590654,direct overlap,GWAS Catalog mapped; VEP transcript overlap
+SPI1,ENSG00000066336,rs10437655,direct overlap,GWAS Catalog mapped; VEP transcript overlap
+TPTE2P2,ENSG00000272281,rs9535966,direct overlap,GWAS Catalog mapped; VEP transcript overlap
+TREM2,ENSG00000095970,rs75932628,direct overlap,GWAS Catalog mapped; VEP transcript overlap
+ULK4,ENSG00000168038,rs73069394,direct overlap,GWAS Catalog mapped; VEP transcript overlap
+ANKRD33BP2,,rs75184591,mapped nearby,GWAS Catalog mapped
+BIN1,,rs6733839,mapped nearby,GWAS Catalog mapped
+ECHDC3,,rs7920721,mapped nearby,GWAS Catalog mapped
+HCG27,,rs17197839,mapped nearby,GWAS Catalog mapped
+HLA-C,,rs17197839,mapped nearby,GWAS Catalog mapped
+HLA-DQA1,,rs9271493,mapped nearby,GWAS Catalog mapped
+HLA-DRB1,,rs9271493,mapped nearby,GWAS Catalog mapped
+LINC02695,,rs10792832,mapped nearby,GWAS Catalog mapped
+LINC02750,,rs1813937,mapped nearby,GWAS Catalog mapped
+MMP12,,rs573521,mapped nearby,GWAS Catalog mapped
+MMP3,ENSG00000149968,rs573521,mapped nearby,GWAS Catalog mapped; VEP nearby
+NIFKP9,,rs6733839,mapped nearby,GWAS Catalog mapped
+OR4A44P,,rs75184591,mapped nearby,GWAS Catalog mapped
+OR4C50P,,rs1813937,mapped nearby,GWAS Catalog mapped
+PRIM2BP,,rs2693062,mapped nearby,GWAS Catalog mapped
+RBBP4P4,,rs2693062,mapped nearby,GWAS Catalog mapped
+RNU6-560P,ENSG00000200877,rs10792832,mapped nearby,GWAS Catalog mapped; VEP nearby
+USP6NL-AS1,,rs7920721,mapped nearby,GWAS Catalog mapped
+APOC1,ENSG00000130208,rs429358,hypothesis only,VEP nearby
+FAM171A2,ENSG00000161682,rs5848,hypothesis only,VEP nearby
+MIR6843,ENSG00000284280,rs4236673,hypothesis only,VEP nearby
+TOMM40,ENSG00000130204,rs429358,hypothesis only,VEP nearby
